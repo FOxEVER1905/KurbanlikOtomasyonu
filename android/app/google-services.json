@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "938164014491",
+    "project_id": "deneme-3647f",
+    "storage_bucket": "deneme-3647f.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:938164014491:android:fa19503241d2254427253e",
+        "android_client_info": {
+          "package_name": "com.example.kurbanlikotomasyonu"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBaD4NrGIgAy4-RMQXOtJeMbgympqNhT_w"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
